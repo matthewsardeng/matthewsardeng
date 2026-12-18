@@ -6,8 +6,6 @@
   </picture>
 </p>
 
-Full-stack engineer and AI researcher pursuing a **BS in Computer Science (AI Specialization)** at **Holy Angel University** in Pampanga, Philippines. From a passing thought to a working creation, I build across applied machine learning, software systems, and embedded hardware.
-
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:matthewsardeng@gmail.com) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/sardengmath/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mathsardines/)
 
 ## Focus
@@ -24,7 +22,6 @@ Full-stack engineer and AI researcher pursuing a **BS in Computer Science (AI Sp
 | `2025` | **Science Castle Asia Gold** | Gold Distinction & Top 12 Plenary Oral Presenter among 400+ entries in Malaysia |
 | `2025` | **House Resolution No. 412** | Congressional Commendation, Philippine House of Representatives |
 | `2025` `2026` | **CISTEM & Cancer Summit** | STEM Changemaker (2026) & National Cancer Summit Abstract Award (2025) |
-| `Verified` | **[CompTIA Tech+](https://cp.certmetrics.com/comptia/en/public/verify/credential/70c0218454d94bbba8eb9bc17793dd0f)** | Computing, systems, networking, and security certification |
 
 ## Roles & stack
 
