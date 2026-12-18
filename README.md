@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner-light.svg" width="100%" alt="Matthew Sardeng: Software engineer building local-first desktop, web, and developer tools" />
+    <img src="./assets/banner-light.svg" width="100%" alt="Matthew Sardeng: Full-Stack Engineer and AI Researcher" />
   </picture>
 </p>
 
@@ -12,31 +12,39 @@
   <a href="https://www.facebook.com/sardengmath/">Facebook</a>
 </p>
 
-I am a software engineer based in Pampanga, Philippines, focused on local-first desktop software, browser-native web applications, and engineering workflows. I build tools that run directly on the user's device, favor deterministic verification over guesswork, and respect privacy by default.
+I am Matthew Sardeng, a full-stack engineer and AI researcher pursuing a BS in Computer Science specializing in Artificial Intelligence at Holy Angel University in Pampanga, Philippines. From a passing thought to a working creation, I enjoy seeing what code and curiosity can make possible across applied machine learning, software engineering, and hardware systems.
 
-## Selected work
+## Roles & education
 
-| Project | Focus | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Acuta](https://github.com/matthewsardeng/Acuta)** | Free Windows screen recorder and video editor with crisp full-resolution zoom, smooth mouse cursor, noise suppression, and offline export. | Rust, Tauri, SolidJS, wgpu, WebCodecs, FFmpeg | [Source](https://github.com/matthewsardeng/Acuta) / [Latest Release](https://github.com/matthewsardeng/Acuta/releases/latest) |
-| **[HuliHoot](https://github.com/matthewsardeng/HuliHoot)** | Offline-first PWA that turns everyday room sounds (doorbells, knocks, alarms) into visual and vibration alerts directly on device. | TypeScript, React, WebAssembly, PWA | [Source](https://github.com/matthewsardeng/HuliHoot) / [Live App](https://hulihoot.vercel.app) |
-| **[sardine-stack](https://github.com/matthewsardeng/sardine-stack)** | Portable agent skills for engineering workflow, tactile UI and print PDF design, artifact verification, code review, and technical writing. | Markdown, Agent Skills | [Source](https://github.com/matthewsardeng/sardine-stack) |
+| Organization | Role | Period |
+| :--- | :--- | :--- |
+| **Holy Angel University** | BS Computer Science (AI Specialization) | 2026 to Present |
+| **Google Developer Group on Campus (GDG-HAU)** | Data Science & Analytics Staff | 2026 to Present |
+| **League of Outstanding Programmers (LOOP)** | Research & Development Staff | 2026 to Present |
+
+## Recognition & credentials
+
+- **DepEd National Science & Technology Fair (2025, 2026):** Consecutive National Best Project honors (including Best Presenter and Best Display Board in 2026).
+- **Science Castle Asia Gold Award (2025):** Gold Distinction and Top 12 Plenary Oral Presenter in Cyberjaya, Malaysia among 400+ entries across Asia.
+- **Congressional Commendation (2025):** Recognized under Philippine House of Representatives Resolution No. 412.
+- **CISTEM STEM Changemaker (2026) & Philippine National Cancer Summit (2025):** Recognized for biomedical AI and diagnostic imaging research.
+- **CompTIA Tech+:** Verified foundational certification across computing, systems, networking, and security ([Verify credential](https://cp.certmetrics.com/comptia/en/public/verify/credential/70c0218454d94bbba8eb9bc17793dd0f)).
 
 ## Engineering focus
 
-- **Local-first and private by default:** Process media, audio, and user state directly on device without mandatory accounts or cloud uploads.
-- **Desktop-to-browser systems craft:** Combine native Rust and GPU-accelerated media pipelines with responsive, accessible web interfaces and WebAssembly runtimes.
-- **Artifact-backed verification:** Validate behavior against real built binaries, browser runs, and rendered outputs rather than mocked assumptions.
+- **Applied AI & Research Systems:** Designing deep learning, computer vision, and biosignal models that translate scientific inquiry into practical diagnostic software.
+- **Full-Stack & Native Engineering:** Building end-to-end applications across responsive web interfaces, backend APIs, GPU-accelerated desktop tools, and developer workflows.
+- **Human-Centered Craft & Hardware:** Pairing embedded sensing, assistive technology, and calm, deliberate interface design so complex systems feel intuitive to use.
 
 ## Core stack
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | TypeScript, Rust, HTML, CSS |
-| **Desktop & Media** | Tauri, wgpu, WebGPU, WebCodecs, FFmpeg |
-| **Web & Runtimes** | React, SolidJS, WebAssembly, Progressive Web Apps |
-| **Workflow & Tooling** | Git, Local-First Architectures, Agent Skills |
+| **AI & Machine Learning** | Python, PyTorch, TensorFlow, OpenCV, Scikit-Learn |
+| **Full-Stack & Desktop** | TypeScript, React, Next.js, Rust, Tauri, FastAPI, Node.js |
+| **Embedded & Media** | ESP32, EMG Biosignals, wgpu, WebCodecs, FFmpeg, WebAssembly |
+| **Infrastructure & Tooling** | PostgreSQL, Docker, Google Cloud, Git, GitHub Actions |
 
 ## Contact
 
-For engineering collaboration, technical inquiries, or feedback on any project above, reach out at [matthewsardeng@gmail.com](mailto:matthewsardeng@gmail.com).
+For engineering collaborations, research discussions, or technical inquiries, reach out at [matthewsardeng@gmail.com](mailto:matthewsardeng@gmail.com).
