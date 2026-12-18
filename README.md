@@ -6,45 +6,35 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="mailto:matthewsardeng@gmail.com">Email</a> |
-  <a href="https://www.instagram.com/mathsardines/">Instagram</a> |
-  <a href="https://www.facebook.com/sardengmath/">Facebook</a>
-</p>
+Full-stack engineer and AI researcher pursuing a **BS in Computer Science (AI Specialization)** at **Holy Angel University** in Pampanga, Philippines. From a passing thought to a working creation, I build across applied machine learning, software systems, and embedded hardware.
 
-I am Matthew Sardeng, a full-stack engineer and AI researcher pursuing a BS in Computer Science specializing in Artificial Intelligence at Holy Angel University in Pampanga, Philippines. From a passing thought to a working creation, I enjoy seeing what code and curiosity can make possible across applied machine learning, software engineering, and hardware systems.
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:matthewsardeng@gmail.com) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/sardengmath/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mathsardines/)
 
-## Roles & education
+## Focus
 
-| Organization | Role | Period |
+| Applied AI & Research | Full-Stack & Native | Craft & Hardware |
 | :--- | :--- | :--- |
-| **Holy Angel University** | BS Computer Science (AI Specialization) | 2026 to Present |
-| **Google Developer Group on Campus (GDG-HAU)** | Data Science & Analytics Staff | 2026 to Present |
-| **League of Outstanding Programmers (LOOP)** | Research & Development Staff | 2026 to Present |
+| Deep learning, computer vision, and biosignal models translating scientific inquiry into diagnostic software. | End-to-end web platforms, backend APIs, GPU-accelerated desktop tools, and disciplined engineering workflows. | Embedded sensing, assistive technology, and deliberate interfaces that make complex systems intuitive. |
 
 ## Recognition & credentials
 
-- **DepEd National Science & Technology Fair (2025, 2026):** Consecutive National Best Project honors (including Best Presenter and Best Display Board in 2026).
-- **Science Castle Asia Gold Award (2025):** Gold Distinction and Top 12 Plenary Oral Presenter in Cyberjaya, Malaysia among 400+ entries across Asia.
-- **Congressional Commendation (2025):** Recognized under Philippine House of Representatives Resolution No. 412.
-- **CISTEM STEM Changemaker (2026) & Philippine National Cancer Summit (2025):** Recognized for biomedical AI and diagnostic imaging research.
-- **CompTIA Tech+:** Verified foundational certification across computing, systems, networking, and security ([Verify credential](https://cp.certmetrics.com/comptia/en/public/verify/credential/70c0218454d94bbba8eb9bc17793dd0f)).
+| Year | Distinction | Details |
+| :--- | :--- | :--- |
+| `2025` `2026` | **DepEd NSTF Best Project** | Consecutive national champion; Best Presenter & Best Display Board (2026) |
+| `2025` | **Science Castle Asia Gold** | Gold Distinction & Top 12 Plenary Oral Presenter among 400+ entries in Malaysia |
+| `2025` | **House Resolution No. 412** | Congressional Commendation, Philippine House of Representatives |
+| `2025` `2026` | **CISTEM & Cancer Summit** | STEM Changemaker (2026) & National Cancer Summit Abstract Award (2025) |
+| `Verified` | **[CompTIA Tech+](https://cp.certmetrics.com/comptia/en/public/verify/credential/70c0218454d94bbba8eb9bc17793dd0f)** | Computing, systems, networking, and security certification |
 
-## Engineering focus
+## Roles & stack
 
-- **Applied AI & Research Systems:** Designing deep learning, computer vision, and biosignal models that translate scientific inquiry into practical diagnostic software.
-- **Full-Stack & Native Engineering:** Building end-to-end applications across responsive web interfaces, backend APIs, GPU-accelerated desktop tools, and developer workflows.
-- **Human-Centered Craft & Hardware:** Pairing embedded sensing, assistive technology, and calm, deliberate interface design so complex systems feel intuitive to use.
-
-## Core stack
+| Holy Angel University | GDG on Campus (HAU) | LOOP |
+| :--- | :--- | :--- |
+| BS Computer Science (AI)<br><sub>Since 2026</sub> | Data Science & Analytics Staff<br><sub>Since 2026</sub> | Research & Development Staff<br><sub>Since 2026</sub> |
 
 | Area | Technologies |
 | :--- | :--- |
-| **AI & Machine Learning** | Python, PyTorch, TensorFlow, OpenCV, Scikit-Learn |
-| **Full-Stack & Desktop** | TypeScript, React, Next.js, Rust, Tauri, FastAPI, Node.js |
-| **Embedded & Media** | ESP32, EMG Biosignals, wgpu, WebCodecs, FFmpeg, WebAssembly |
-| **Infrastructure & Tooling** | PostgreSQL, Docker, Google Cloud, Git, GitHub Actions |
-
-## Contact
-
-For engineering collaborations, research discussions, or technical inquiries, reach out at [matthewsardeng@gmail.com](mailto:matthewsardeng@gmail.com).
+| **AI & ML** | `Python` `PyTorch` `TensorFlow` `OpenCV` `Scikit-Learn` |
+| **Full-Stack & Desktop** | `TypeScript` `React` `Next.js` `Rust` `Tauri` `FastAPI` `Node.js` |
+| **Embedded & Media** | `ESP32` `EMG Biosignals` `wgpu` `WebCodecs` `FFmpeg` `WebAssembly` |
+| **Infrastructure** | `PostgreSQL` `Docker` `Google Cloud` `Git` `GitHub Actions` |
