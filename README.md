@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Matthew Sardeng: From a passing thought to a working creation. Applied AI, Full-Stack Systems, Embedded and Media." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+    <img src="./assets/banner-light.png" width="100%" alt="Matthew Sardeng: From a passing thought to a working creation. Applied AI, Full-Stack Systems, Embedded and Media." />
+  </picture>
 </p>
 
-<p align="center">
-  <a href="mailto:matthewsardeng@gmail.com"><img src="https://img.shields.io/badge/Email-8F6A2E?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.facebook.com/sardengmath/"><img src="https://img.shields.io/badge/Facebook-161618?style=flat&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="https://www.instagram.com/mathsardines/"><img src="https://img.shields.io/badge/Instagram-161618?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
+[![Email](https://img.shields.io/badge/Email-24292F?style=flat&logo=gmail&logoColor=white)](mailto:matthewsardeng@gmail.com) [![Facebook](https://img.shields.io/badge/Facebook-24292F?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/sardengmath/) [![Instagram](https://img.shields.io/badge/Instagram-24292F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mathsardines/)
 
 ## HONORS & DISTINCTIONS
 
