@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Matthew Sardeng: International research gold medalist, applied AI builder, and full-stack systems engineer." />
+  <img src="./assets/banner.png" width="100%" alt="Matthew Sardeng: Turning passing thoughts into working creations through code and curiosity." />
 </p>
 
 <p align="center">
@@ -8,23 +8,23 @@
   <a href="https://www.instagram.com/mathsardines/"><img src="https://img.shields.io/badge/Instagram-161618?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-## Distinctions & international record
+## HONORS & DISTINCTIONS
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/honors-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/honors-light.png" />
-  <img src="./assets/honors-light.png" width="100%" alt="Distinctions and international record: Science Castle Asia 2025 Gold Distinction and Top 12 Plenary Oral Presenter among 400+ entries in Malaysia, consecutive 2025 and 2026 DepEd NSTF Best Project champion with Best Presenter and Best Display Board in 2026, House Resolution No. 412 Congressional Commendation, CISTEM STEM Changemaker 2026, and National Cancer Summit Abstract Award 2025." />
+  <img src="./assets/honors-light.png" width="100%" alt="Honors and distinctions: Science Castle Asia 2025 Gold Distinction and Top 12 Plenary Oral Presenter among 400+ entries in Malaysia, consecutive 2025 and 2026 DepEd NSTF Best Project champion with Best Presenter and Best Display Board in 2026, House Resolution No. 412 Congressional Commendation, CISTEM STEM Changemaker 2026, and National Cancer Summit Abstract Award 2025." />
 </picture>
 
-## Research & engineering focus
+## RESEARCH & ENGINEERING
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.png" />
-  <img src="./assets/focus-light.png" width="100%" alt="Research and engineering focus across three areas: Applied AI and Research, Full-Stack and Native, and Craft and Hardware." />
+  <img src="./assets/focus-light.png" width="100%" alt="Research and engineering focus across Applied AI and Research, Full-Stack and Native, and Craft and Hardware." />
 </picture>
 
-## Affiliations & technical stack
+## AFFILIATIONS & STACK
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/roles-stack-dark.png" />
@@ -33,9 +33,9 @@
 </picture>
 
 <details>
-<summary>Plain-text record (accessibility and copyable reference)</summary>
+<summary>Plain-text record</summary>
 
-### Distinctions & international record
+### HONORS & DISTINCTIONS
 
 - **Science Castle Asia (2025):** Gold Distinction and Top 12 Plenary Oral Presenter among 400+ entries in Malaysia.
 - **DepEd NSTF Best Project (2025, 2026):** Consecutive national champion; Best Presenter and Best Display Board (2026).
@@ -43,19 +43,19 @@
 - **CISTEM (2026):** STEM Changemaker.
 - **National Cancer Summit (2025):** Abstract Award.
 
-### Research & engineering focus
+### RESEARCH & ENGINEERING
 
 - **Applied AI & Research:** Deep learning, computer vision, and biosignal models translating scientific inquiry into diagnostic software.
 - **Full-Stack & Native:** End-to-end web platforms, backend APIs, GPU-accelerated desktop tools, and disciplined engineering workflows.
 - **Craft & Hardware:** Embedded sensing, assistive technology, and deliberate interfaces that make complex systems intuitive.
 
-### Affiliations
+### AFFILIATIONS
 
 - **Holy Angel University:** BS Computer Science (AI), since 2026.
 - **GDG on Campus (HAU):** Data Science & Analytics Staff, since 2026.
 - **LOOP:** Research & Development Staff, since 2026.
 
-### Technical stack
+### TECHNICAL STACK
 
 - **AI & ML:** `Python`, `PyTorch`, `TensorFlow`, `OpenCV`, `Scikit-Learn`
 - **Full-Stack & Desktop:** `TypeScript`, `React`, `Next.js`, `Rust`, `Tauri`, `FastAPI`, `Node.js`
