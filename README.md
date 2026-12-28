@@ -1,108 +1,65 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner-light.svg" width="100%" alt="Matthew Sardeng: Full-Stack Engineer and AI Researcher" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+    <img src="./assets/banner-light.png" width="100%" alt="Matthew Sardeng: From a passing thought to a working creation. Applied AI, Full-Stack Systems, Embedded and Media." />
   </picture>
 </p>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:matthewsardeng@gmail.com) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/sardengmath/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mathsardines/)
+[![Email](https://img.shields.io/badge/Email-24292F?style=flat&logo=gmail&logoColor=white)](mailto:matthewsardeng@gmail.com) [![Facebook](https://img.shields.io/badge/Facebook-24292F?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/sardengmath/) [![Instagram](https://img.shields.io/badge/Instagram-24292F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/mathsardines/)
 
-## Focus
+## HONORS & DISTINCTIONS
 
-<table>
-  <thead>
-    <tr>
-      <th width="420" align="left">Applied AI &amp; Research</th>
-      <th width="420" align="left">Full-Stack &amp; Native</th>
-      <th width="420" align="left">Craft &amp; Hardware</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">Deep learning, computer vision, and biosignal models translating scientific inquiry into diagnostic software.</td>
-      <td valign="top">End-to-end web platforms, backend APIs, GPU-accelerated desktop tools, and disciplined engineering workflows.</td>
-      <td valign="top">Embedded sensing, assistive technology, and deliberate interfaces that make complex systems intuitive.</td>
-    </tr>
-  </tbody>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/honors-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/honors-light.png" />
+  <img src="./assets/honors-light.png" width="100%" alt="Honors and distinctions: Science Castle Asia 2025 Gold Award (top-ranked of 400+ Asian entries, Plenary Oral Presenter in Malaysia), consecutive 2025 and 2026 DepEd NSTF Best Project champion with Best Presenter and Best Display Board in 2026, House Resolution No. 412 Congressional Commendation, CISTEM STEM Changemaker 2026, and National Cancer Summit Abstract Award 2025." />
+</picture>
 
-## Recognition & credentials
+## RESEARCH & ENGINEERING
 
-<table>
-  <thead>
-    <tr>
-      <th width="160" align="left">Year</th>
-      <th width="310" align="left">Distinction</th>
-      <th width="790" align="left">Details</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>2025</code> <code>2026</code></td>
-      <td><strong>DepEd NSTF Best Project</strong></td>
-      <td>Consecutive national champion; Best Presenter &amp; Best Display Board (2026)</td>
-    </tr>
-    <tr>
-      <td><code>2025</code></td>
-      <td><strong>Science Castle Asia Gold</strong></td>
-      <td>Gold Distinction &amp; Top 12 Plenary Oral Presenter among 400+ entries in Malaysia</td>
-    </tr>
-    <tr>
-      <td><code>2025</code></td>
-      <td><strong>House Resolution No. 412</strong></td>
-      <td>Congressional Commendation, Philippine House of Representatives</td>
-    </tr>
-    <tr>
-      <td><code>2025</code> <code>2026</code></td>
-      <td><strong>CISTEM &amp; Cancer Summit</strong></td>
-      <td>STEM Changemaker (2026) &amp; National Cancer Summit Abstract Award (2025)</td>
-    </tr>
-  </tbody>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.png" />
+  <img src="./assets/focus-light.png" width="100%" alt="Research and engineering focus across Applied AI and Research, Full-Stack and Native, and Craft and Hardware." />
+</picture>
 
-## Roles & stack
+## AFFILIATIONS & STACK
 
-<table>
-  <thead>
-    <tr>
-      <th width="420" align="left">Holy Angel University</th>
-      <th width="420" align="left">GDG on Campus (HAU)</th>
-      <th width="420" align="left">LOOP</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">BS Computer Science (AI)<br><sub>Since 2026</sub></td>
-      <td valign="top">Data Science &amp; Analytics Staff<br><sub>Since 2026</sub></td>
-      <td valign="top">Research &amp; Development Staff<br><sub>Since 2026</sub></td>
-    </tr>
-  </tbody>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/roles-stack-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/roles-stack-light.png" />
+  <img src="./assets/roles-stack-light.png" width="100%" alt="Affiliations since 2026 at Holy Angel University (BS Computer Science, AI), GDG on Campus HAU (Data Science and Analytics Staff), and LOOP (Research and Development Staff), alongside technical stack across AI and Machine Learning, Full-Stack and Desktop, Embedded and Media, and Infrastructure." />
+</picture>
 
-<table>
-  <thead>
-    <tr>
-      <th width="290" align="left">Area</th>
-      <th width="970" align="left">Technologies</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>AI &amp; ML</strong></td>
-      <td><code>Python</code> <code>PyTorch</code> <code>TensorFlow</code> <code>OpenCV</code> <code>Scikit-Learn</code></td>
-    </tr>
-    <tr>
-      <td><strong>Full-Stack &amp; Desktop</strong></td>
-      <td><code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Rust</code> <code>Tauri</code> <code>FastAPI</code> <code>Node.js</code></td>
-    </tr>
-    <tr>
-      <td><strong>Embedded &amp; Media</strong></td>
-      <td><code>ESP32</code> <code>EMG Biosignals</code> <code>wgpu</code> <code>WebCodecs</code> <code>FFmpeg</code> <code>WebAssembly</code></td>
-    </tr>
-    <tr>
-      <td><strong>Infrastructure</strong></td>
-      <td><code>PostgreSQL</code> <code>Docker</code> <code>Google Cloud</code> <code>Git</code> <code>GitHub Actions</code></td>
-    </tr>
-  </tbody>
-</table>
+<details>
+<summary>Plain-text record</summary>
+
+### Honors & distinctions
+
+- **Science Castle Asia (2025):** Gold Award, top-ranked of 400+ Asian entries and Plenary Oral Presenter in Malaysia.
+- **DepEd NSTF Best Project (2025, 2026):** Consecutive national champion; Best Presenter and Best Display Board (2026).
+- **House Resolution No. 412 (2025):** Congressional Commendation, Philippine House of Representatives.
+- **CISTEM (2026):** STEM Changemaker.
+- **National Cancer Summit (2025):** Abstract Award.
+
+### Research & engineering
+
+- **Applied AI & Research:** Deep learning, computer vision, and biosignal models translating scientific inquiry into diagnostic software.
+- **Full-Stack & Native:** End-to-end web platforms, backend APIs, GPU-accelerated desktop tools, and disciplined engineering workflows.
+- **Craft & Hardware:** Embedded sensing, assistive technology, and deliberate interfaces that make complex systems intuitive.
+
+### Affiliations
+
+- **Holy Angel University:** BS Computer Science (AI), since 2026.
+- **GDG on Campus (HAU):** Data Science & Analytics Staff, since 2026.
+- **LOOP:** Research & Development Staff, since 2026.
+
+### Technical stack
+
+- **AI & Machine Learning:** `Python`, `PyTorch`, `TensorFlow`, `OpenCV`, `Scikit-Learn`
+- **Full-Stack & Desktop:** `TypeScript`, `React`, `Next.js`, `Rust`, `Tauri`, `FastAPI`, `Node.js`
+- **Embedded & Media:** `ESP32`, `EMG Biosignals`, `wgpu`, `WebCodecs`, `FFmpeg`, `WebAssembly`
+- **Infrastructure:** `PostgreSQL`, `Docker`, `Google Cloud`, `Git`, `GitHub Actions`
+
+</details>
